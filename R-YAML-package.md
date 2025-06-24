@@ -312,6 +312,4 @@ Outputs:
 <h3 id="Additional_documentation">  Additional documentation </h3>
 <p></p>
 
-For more information, run <code>help(package='yaml')</code> or <code>example('yaml-package')</code> for some examples. The R [YAML](http://yaml.org/) package implements the [libyaml](http://pyyaml.org/wiki/LibYAML) YAML parser and emitter for R.
-
-You can see the development history of this package [here](http://github.com/viking/r-yaml/tree/master).
+For more information, run <code>help(package='yaml')</code> or <code>example('yaml-package')</code> for some examples.
